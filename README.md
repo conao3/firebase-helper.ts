@@ -1,10 +1,14 @@
-# firebase-helper.ts
+<p align="center"><img src="docs/assets/banner.png" alt="firebase-helper.ts: Conao's helper API working on Google firebase" width="880"></p>
+
+<p align="center"><strong>Conao's helper API working on Google firebase</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/firebase-helper.ts" alt="License"></a> <a href="https://github.com/conao3/firebase-helper.ts/stargazers"><img src="https://img.shields.io/github/stars/conao3/firebase-helper.ts?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#overview">Overview</a> | <a href="#usage">Usage</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+
+<h1>firebase-helper.ts</h1>
 
 A collection of utility Cloud Functions hosted on Google Firebase.
-
-[![License](https://img.shields.io/github/license/conao3/firebase-helper.ts.svg?style=flat-square)](https://github.com/conao3/firebase-helper.ts/blob/master/LICENSE)
-[![Release](https://img.shields.io/github/tag/conao3/firebase-helper.ts.svg?style=flat-square)](https://github.com/conao3/firebase-helper.ts/releases)
-[![Build Status](https://img.shields.io/travis/conao3/firebase-helper.ts/master.svg?style=flat-square)](https://travis-ci.org/conao3/firebase-helper.ts)
 
 ## Overview
 
