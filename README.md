@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="firebase-helper.ts: Conao's helper API working on Google firebase" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="firebase-helper.ts: Small helper endpoints on Firebase Cloud Functions, such as SVG badges" width="880"></p>
 
-<p align="center"><strong>Conao's helper API working on Google firebase</strong></p>
+<p align="center"><strong>Small helper endpoints on Firebase Cloud Functions, such as SVG badges</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/firebase-helper.ts" alt="License"></a> <a href="https://github.com/conao3/firebase-helper.ts/stargazers"><img src="https://img.shields.io/github/stars/conao3/firebase-helper.ts?style=flat" alt="GitHub stars"></a></p>
 
